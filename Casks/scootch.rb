@@ -1,6 +1,6 @@
 cask "scootch" do
-  version "1.4.0"
-  sha256 "e4c08f0be80474656ac50bfef1e73c52138b7f4198ccfe7b04bd3b6557f9e3ad"
+  version "2.0.0"
+  sha256 "25d1d5c937f884e32fb9f94dff912ea4cc96c0736deec498abc4ed1d60b5773b"
 
   url "https://getscootch.com/download/mac/#{version}"
   name "Scootch"
